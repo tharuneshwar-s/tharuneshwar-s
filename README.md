@@ -21,7 +21,6 @@ src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColo
 <!-- ABOUT SECTION -->
 <div align="center">
   <h2>👨‍💻 About Me</h2>
-  <img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/gist/patevs/b007a0e98fb216438d4cbf559fac4166/raw/88f20c9d749d756be63f22b09f3c4ac570bc5101/programming.gif" />
 
   <p align="left" style="margin-top: 20px; font-size: 16px;">
     AI Engineer at <b>Virtusa</b> and Co-founder of <b>Lernexia</b>. I build autonomous AI agents, multi-agent systems and the MCP tooling they run on, and turn research into products people use.
@@ -35,10 +34,6 @@ src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColo
     <li>🤝 Open for collaborations on autonomous systems and intelligent automation</li>
     <li>⚡ Fun fact: avid explorer of new tech 👨‍💻 || football enthusiast ⚽ || love time with friends 😻</li>
   </ul>
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 </div>
 
 <!-- PROJECTS SECTION -->
@@ -66,18 +61,10 @@ D. Mohanapriya, P. Mathivanan, **S. Tharuneshwar**, V. Somanathan, K. Raaghul<br
 
 </div>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</div>
-
 <!-- CONTRIBUTIONS SECTION -->
 <h2 align="center">📈 Contributions</h2>
 <div align="center">
   <img alt="snake eating my contributions" width="95%" src="https://raw.githubusercontent.com/tharuneshwar-s/tharuneshwar-s/output/github-contribution-grid-snake-dark.svg" />
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 </div>
 
 <!-- SKILLS SECTION -->
@@ -132,10 +119,6 @@ D. Mohanapriya, P. Mathivanan, **S. Tharuneshwar**, V. Somanathan, K. Raaghul<br
 
 </div>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</div>
-
 <!-- GITHUB STATS SECTION -->
 <h2 align="center">📊 GitHub Stats</h2>
 
@@ -143,10 +126,6 @@ D. Mohanapriya, P. Mathivanan, **S. Tharuneshwar**, V. Somanathan, K. Raaghul<br
   <img src="https://github-readme-stats-one-bice.vercel.app/api?username=tharuneshwar-s&theme=tokyonight&show_icons=true&count_private=true&hide_border=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" width="48%" alt="@tharuneshwar-s's github stats" />
   <img src="https://streak-stats.demolab.com?user=tharuneshwar-s&theme=tokyonight&hide_border=true&fire=EB5454&dates=EB5454" width="48%" alt="streak stats" />
   <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=tharuneshwar-s&theme=tokyonight&layout=compact&hide_border=true" width="38%" alt="top languages" />
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 </div>
 
 <!-- CONNECT SECTION -->
